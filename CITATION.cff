@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the versioned research release."
+title: "Sustainable AI Engineering and Growing Hybrid Intelligence (SAE-GHI)"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: "ChatGPT (OpenAI)"
+repository-code: "https://github.com/sizhet/Sustainable-AI-Engineering-and-Growing-Hybrid-Intelligence"
+abstract: >-
+  From the 5X Rational Reference and Growing BU Plugins to Structural Alignment
+  and Generalized Intelligence Spillover. SAE-GHI proposes a research framework
+  connecting sustainable human–AI engineering, growing professional intelligence
+  architectures, and hybrid computational architecture evolution. The 5X Rational
+  Reference is an adaptive action anchor rather than a demonstrated optimum or
+  a ceiling on AI capability. Code–Understanding Co-Growth, Human-Masterability,
+  and intelligence inheritance guide the qualification of engineering outcomes.
+  Universal Intelligence Chassis and Growing Brain Unit Plugins provide candidate
+  mechanisms for modular professional intelligence, qualified isolation, and
+  structural scaling. Comparative analysis of large language models and Structural
+  Intelligence motivates multi-encoding and multi-operator learning, structural
+  alignment, and the Generalized Intelligence Spillover hypothesis. The Market
+  Intelligence Framework provides a proposed engineering testbed for parameter
+  adaptation, method learning, and conditional intelligence inheritance. The
+  release presents conceptual research, candidate specifications, and proposed
+  comparative experiments, not an empirically validated production system.
+  ChatGPT contributed to conceptual development, comparative analysis, research
+  organization, and drafting; human responsibility for publication and research
+  verification remains with the human author.
+keywords:
+  - Structural Intelligence
+  - Sustainable AI Engineering
+  - Human-AI Collaboration
+  - 5X Rational Reference
+  - Code-Understanding Co-Growth
+  - Human-Masterability
+  - Universal Intelligence Chassis
+  - Growing Brain Unit Plugins
+  - Method Learning
+  - Parameter Learning
+  - Structural Scaling
+  - Generalized Intelligence Spillover
+  - Intelligence Structural Misalignment
+  - Hybrid Intelligence
+  - Market Intelligence Framework
