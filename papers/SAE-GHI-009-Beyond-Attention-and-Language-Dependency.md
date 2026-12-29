@@ -25,7 +25,7 @@ This is complementary to the two-anchor account in [SAE-GHI-008](SAE-GHI-008-Two
 Scaled dot-product attention is commonly expressed as:
 
 $$
-\operatorname{Attention}(Q,K,V)=\operatorname{softmax}(QK^\top/\sqrt{d_k})V.
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}(QK^\top/\sqrt{d_k})V.
 $$
 
 Here Q and K are query and key representations, V contains value representations, and d_k is the key dimension. The operation computes relative compatibility and uses normalized weights to aggregate values. Masks and other architectural choices may restrict the available relationships.
