@@ -452,3 +452,7 @@
 122. Embodied Rational Reference Intelligence (ERRI) - \
     Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution. \
     Repository: https://github.com/sizhet/Embodied-Rational-Reference-Intelligence               
+    
+123. Sustainable AI Engineering and Growing Hybrid Intelligence (SAE-GHI) - \
+    From the 5X Rational Reference and Growing BU Plugins to Structural Alignment and Generalized Intelligence Spillover. \
+    Repository: https://github.com/sizhet/Sustainable-AI-Engineering-and-Growing-Hybrid-Intelligence    

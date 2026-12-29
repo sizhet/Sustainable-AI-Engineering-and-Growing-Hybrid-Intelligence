@@ -44,3 +44,7 @@ keywords:
   - Intelligence Structural Misalignment
   - Hybrid Intelligence
   - Market Intelligence Framework
+license: Apache-2.0
+# Confirm the actual date at publication; adjust if the release date changes.
+date-released: "2026-12-28"
+# Add the version-specific DOI once Zenodo registers the release.

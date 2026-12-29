@@ -3,6 +3,7 @@
   "upload_type": "publication",
   "publication_type": "report",
   "version": "0.1.0",
+  "license": "Apache-2.0",
   "creators": [
     {
       "name": "Tan, Sizhe"
@@ -25,6 +26,13 @@
     "Parameter Learning",
     "Market Intelligence Framework",
     "Evolutionary Freedom"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Sustainable-AI-Engineering-and-Growing-Hybrid-Intelligence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ],
   "language": "eng",
   "access_right": "open"
