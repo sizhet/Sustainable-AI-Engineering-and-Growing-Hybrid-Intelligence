@@ -199,6 +199,8 @@ Additional navigation: [Figure Index](FIGURE-INDEX.md) · [Changelog](CHANGELOG.
 - **Sizhe Tan** — research direction, conceptual development, professional problem formulation and repository stewardship.
 - **ChatGPT (OpenAI)** — AI research collaborator contributing comparative analysis, conceptual development, experimental design, drafting and illustrations. This acknowledgment describes AI contribution; human release stewardship and accountability remain with the human contributor.
 
+- **DOI:** 10.5281/zenodo.25736024
+
 Use [CITATION.cff](CITATION.cff) for citation metadata and [zenodo.json](.zenodo.json) for archival metadata. A DOI should be cited only after registration and verification. See [LICENSE](LICENSE) for the applicable license terms.
 
 ---

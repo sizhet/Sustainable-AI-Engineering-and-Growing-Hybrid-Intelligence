@@ -23,6 +23,8 @@ This changelog records changes in research intelligence, engineering designs, ev
 **Release status:** Prepared research scope; publication and final qualification pending.  
 **Evidence status:** Conceptual frameworks, proposed engineering designs, illustrative examples, and testable hypotheses. No completed benchmark campaign or production implementation is claimed.
 
+**DOI:** 10.5281/zenodo.25736024
+
 ### Added — Sustainable Human–AI Engineering
 
 - A public-facing article, [AI-Coding Collective Overreaction and the 5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md), connecting collective response to sustainable engineering choices.
