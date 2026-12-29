@@ -23,6 +23,7 @@ This repository is a research relay connecting public discussion, practical Mark
 | Reader | Recommended entry point |
 |---|---|
 | General readers, engineering leaders and AI practitioners | [AI-Coding Collective Overreaction and the 5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md) |
+| General readers, engineering leaders and AI practitioners (PDF) | [AI-Coding Collective Overreaction and the 5X Rational Reference (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf) |
 | MIF developers and system architects | [MIF Architecture and Engineering Guidance Update](MIF-ARCHITECTURE-AND-ENGINEERING-GUIDANCE-UPDATE.md) |
 | Researchers | [Abstract](ABSTRACT.md), [Research Map](RESEARCH-MAP.md), [High Water Marks](research/HIGH-WATER-MARKS.md) |
 | Experimental practitioners | [Claims and Testable Hypotheses](research/CLAIMS-AND-TESTABLE-HYPOTHESES.md), [Baselines and MVP Validation](research/BASELINES-AND-MVP-VALIDATION.md) |
@@ -187,7 +188,7 @@ A contribution should identify its residual, scope, baseline, evidence, applicab
 
 ## 13. Repository navigation and release
 
-The planned v0.1.0 collection contains 46 files: 14 root files, 12 papers, 3 specifications, 2 examples, 5 research documents and 10 figures. The collection intentionally remains lightweight.
+The planned v0.1.0 collection contains 47 files: 15 root files, 12 papers, 3 specifications, 2 examples, 5 research documents and 10 figures. The collection intentionally remains lightweight.
 
 Additional navigation: [Figure Index](FIGURE-INDEX.md) · [Changelog](CHANGELOG.md) · [Release Notes](GitHub-Release-Notes-v0.1.0.md) · [ResearchGate Overview](SAE-GHI-v0.1.0-ResearchGate-Overview.pdf).
 

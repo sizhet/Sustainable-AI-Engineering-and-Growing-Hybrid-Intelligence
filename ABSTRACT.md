@@ -52,6 +52,7 @@ Negative results, failed candidates, and unresolved residuals are valuable resea
 
 - [README](README.md) — repository overview and reading paths.
 - [AI-Coding 5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md) — public-facing engineering discussion.
+- [AI-CODING-5X-RATIONAL-REFERENCE (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf) — public-facing engineering discussion.pdf)
 - [MIF Architecture and Engineering Guidance Update](MIF-ARCHITECTURE-AND-ENGINEERING-GUIDANCE-UPDATE.md) — professional engineering direction.
 - [Research Map](RESEARCH-MAP.md) — relationships among research contributions.
 - [High Water Marks](research/HIGH-WATER-MARKS.md) — current recognitions and evidence boundaries.

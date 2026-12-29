@@ -77,6 +77,7 @@ M0–M2 are the suggested initial engineering focus. Architecture distillation m
 | Reader | Recommended entry |
 |---|---|
 | General readers and engineering leaders | [AI-Coding Collective Overreaction and the 5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md) |
+| General readers and engineering leaders (PDF) | [AI-Coding Collective Overreaction and the 5X Rational Reference (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf) |
 | MIF engineers and software architects | [MIF Architecture and Engineering Guidance Update](MIF-ARCHITECTURE-AND-ENGINEERING-GUIDANCE-UPDATE.md) |
 | Researchers exploring the full framework | [README](README.md) and [Research Map](RESEARCH-MAP.md) |
 | Method learning practitioners | [MIF Hybrid Parameter and Method Learning](specs/SPEC-003-MIF-Hybrid-Parameter-and-Method-Learning.md) and [Pattern Matching BU Growth](examples/EX-001-MIF-Pattern-Matching-BU-Growth.md) |
@@ -87,7 +88,7 @@ M0–M2 are the suggested initial engineering focus. Architecture distillation m
 
 ## Research assets
 
-The planned release contains 46 files, including 14 root and release assets, 12 research papers, 3 engineering specifications, 2 examples, 5 research documents and 10 figures.
+The planned release contains 47 files, including 15 root and release assets, 12 research papers, 3 engineering specifications, 2 examples, 5 research documents and 10 figures.
 
 The research organization includes 20 High Water Marks, 20 Guiding Principles, 12 principal claims, 55 proposed hypotheses across 13 families, 5 comparative baselines, 6 priority MVP experiments, 21 open residuals and 6 research relay directions. These counts describe the planned research catalog, not completed experiments.
 

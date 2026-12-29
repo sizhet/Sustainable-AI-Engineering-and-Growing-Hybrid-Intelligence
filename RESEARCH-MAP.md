@@ -13,6 +13,7 @@ This map organizes the research by intellectual dependency, engineering responsi
 Start with the [README](README.md) and [Abstract](ABSTRACT.md). The two principal action anchors are:
 
 - [AI-Coding Collective Overreaction and the 5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md): a public-facing reference for sustainable human–AI engineering.
+- [AI-Coding Collective Overreaction and the 5X Rational Reference (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf): a public-facing reference for sustainable human–AI engineering (PDF).
 - [MIF Architecture and Engineering Guidance Update](MIF-ARCHITECTURE-AND-ENGINEERING-GUIDANCE-UPDATE.md): a professional engineering reference for the Market Intelligence Framework (MIF).
 
 ## 2. Three connected research lines

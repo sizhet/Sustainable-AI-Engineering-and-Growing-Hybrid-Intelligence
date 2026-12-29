@@ -247,6 +247,7 @@ A proposed terminology revision should record the term, previous definition, pro
 
 - [README](README.md) and [Research Map](RESEARCH-MAP.md)
 - [5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md)
+- [5X Rational Reference (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf)
 - [MIF Architecture and Engineering Guidance Update](MIF-ARCHITECTURE-AND-ENGINEERING-GUIDANCE-UPDATE.md)
 - [High Water Marks](research/HIGH-WATER-MARKS.md)
 - [Guiding Principles](research/GUIDING-PRINCIPLES.md)

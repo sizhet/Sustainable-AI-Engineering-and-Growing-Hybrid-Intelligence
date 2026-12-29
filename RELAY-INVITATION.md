@@ -23,6 +23,7 @@ A relay is successful when it leaves the next participant with a better-qualifie
 | Participant | Suggested entry point | Potential contribution |
 |---|---|---|
 | General reader or engineering manager | [5X Rational Reference](AI-CODING-5X-RATIONAL-REFERENCE.md) | A practical governance experiment or counterexample |
+| General reader or engineering manager (PDF) | [5X Rational Reference (PDF)](AI-CODING-5X-RATIONAL-REFERENCE.pdf) | A practical governance experiment or counterexample (PDF) |
 | Software engineer or architect | [UIC and BU Plugin Contract](specs/SPEC-002-Universal-Chassis-and-Growing-BU-Plugin-Contract.md) | A lightweight contract, isolation test or architectural alternative |
 | Financial algorithm researcher | [MIF Method Learning Example](examples/EX-001-MIF-Pattern-Matching-BU-Growth.md) | A reproducible parameter or method learning experiment |
 | Geoscientist or other domain specialist | [Cross-Domain Example](examples/EX-002-Cross-Domain-Intelligence-Chassis-and-Structural-Alignment.md) | A qualified common structure or domain-specific residual |
