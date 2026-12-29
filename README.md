@@ -188,7 +188,7 @@ A contribution should identify its residual, scope, baseline, evidence, applicab
 
 ## 13. Repository navigation and release
 
-The planned v0.1.0 collection contains 47 files: 15 root files, 12 papers, 3 specifications, 2 examples, 5 research documents and 10 figures. The collection intentionally remains lightweight.
+The v0.1.0 collection contains 47 files: 15 root files, 12 papers, 3 specifications, 2 examples, 5 research documents and 10 figures. The collection intentionally remains lightweight.
 
 Additional navigation: [Figure Index](FIGURE-INDEX.md) · [Changelog](CHANGELOG.md) · [Release Notes](GitHub-Release-Notes-v0.1.0.md) · [ResearchGate Overview](SAE-GHI-v0.1.0-ResearchGate-Overview.pdf).
 

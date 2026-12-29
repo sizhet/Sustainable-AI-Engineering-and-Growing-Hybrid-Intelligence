@@ -17,7 +17,7 @@ This changelog records changes in research intelligence, engineering designs, ev
 - Reconcile hypothesis identifiers and formulations across the papers and research register, including CG-H1 through CG-H4.
 - Confirm contributor attribution, license, release date, and archival metadata. Add the DOI only after it has actually been assigned.
 
-## [0.1.0] — Initial research release (planned)
+## [0.1.0] — Initial research release
 
 **Research snapshot date:** 2026-12-28  
 **Release status:** Prepared research scope; publication and final qualification pending.  
@@ -109,10 +109,10 @@ The six proposed experiment directions are engineering governance, MIF parameter
 ### Added — Navigation, visual assets, and release package
 
 - [README](README.md), [Abstract](ABSTRACT.md), [Research Map](RESEARCH-MAP.md), [Glossary](GLOSSARY.md), [Figure Index](FIGURE-INDEX.md), and [Relay Invitation](RELAY-INVITATION.md).
-- Ten planned English-language research figures covering the three research lines and MIF engineering evolution.
+- Ten English-language research figures covering the three research lines and MIF engineering evolution.
 - Release package scope includes LICENSE, CITATION.cff, zenodo.json, GitHub release notes, and a ResearchGate overview PDF. These are subject to final assembly and metadata verification.
 
-The intended package contains 46 files: 14 root files, 12 papers, three specifications, two examples, five research documents, and ten figures. This is the planned inventory, not a verified filesystem count.
+The intended package contains 47 files: 15 root files, 12 papers, three specifications, two examples, five research documents, and ten figures. 
 
 ### Research lineage
 

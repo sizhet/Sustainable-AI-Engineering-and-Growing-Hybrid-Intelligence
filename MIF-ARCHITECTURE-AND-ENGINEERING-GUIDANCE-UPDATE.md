@@ -279,4 +279,4 @@ MIF should produce not only market intelligence but also the intelligence requir
 
 [README](README.md) · [Research Map](RESEARCH-MAP.md) · [Glossary](GLOSSARY.md) · [High Water Marks](research/HIGH-WATER-MARKS.md) · [Guiding Principles](research/GUIDING-PRINCIPLES.md) · [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md)
 
-All internal references follow the SAE-GHI v0.1.0 planned repository structure. Referenced assets may be pending during production and must be checked before release.
+All internal references follow the SAE-GHI v0.1.0 repository structure. Referenced assets may be pending during production and must be checked before release.

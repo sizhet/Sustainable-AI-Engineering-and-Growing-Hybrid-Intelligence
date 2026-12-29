@@ -234,6 +234,4 @@ Open research includes semantic contract inference, mapping loss, hidden depende
 - [EX-001 — MIF Pattern Matching BU Growth](../examples/EX-001-MIF-Pattern-Matching-BU-Growth.md)
 - [High Water Marks](../research/HIGH-WATER-MARKS.md) — HWM-07–12 and HWM-19.
 
-References to planned repository assets are relative paths and require release-time verification.
-
 > A growing chassis should standardize the conditions of qualified cooperation, not the internal intelligence of every professional BU.

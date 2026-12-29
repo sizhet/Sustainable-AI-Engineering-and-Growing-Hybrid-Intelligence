@@ -230,7 +230,7 @@ The 5X reference itself follows this protocol. Its value is to initiate controll
 - [Research Map](../RESEARCH-MAP.md)
 - [Relay Invitation](../RELAY-INVITATION.md)
 
-These relative links refer to the planned v0.1.0 repository layout and should be checked before release.
+These relative links refer to the v0.1.0 repository layout and should be checked before release.
 
 ## 8. Closing recognition
 

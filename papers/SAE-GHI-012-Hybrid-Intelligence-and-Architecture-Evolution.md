@@ -190,4 +190,4 @@ The immediate objective is a professional system that works, can be understood a
 - [Baselines and MVP Validation](../research/BASELINES-AND-MVP-VALIDATION.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Internal links follow the planned v0.1.0 repository layout and require release-time verification. No external DOI or experimental result is asserted in this paper.*
+*Internal links follow the v0.1.0 repository layout and require release-time verification. No external DOI or experimental result is asserted in this paper.*

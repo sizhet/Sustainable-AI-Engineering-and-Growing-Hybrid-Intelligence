@@ -88,9 +88,9 @@ M0–M2 are the suggested initial engineering focus. Architecture distillation m
 
 ## Research assets
 
-The planned release contains 47 files, including 15 root and release assets, 12 research papers, 3 engineering specifications, 2 examples, 5 research documents and 10 figures.
+The release contains 47 files, including 15 root and release assets, 12 research papers, 3 engineering specifications, 2 examples, 5 research documents and 10 figures.
 
-The research organization includes 20 High Water Marks, 20 Guiding Principles, 12 principal claims, 55 proposed hypotheses across 13 families, 5 comparative baselines, 6 priority MVP experiments, 21 open residuals and 6 research relay directions. These counts describe the planned research catalog, not completed experiments.
+The research organization includes 20 High Water Marks, 20 Guiding Principles, 12 principal claims, 55 proposed hypotheses across 13 families, 5 comparative baselines, 6 priority MVP experiments, 21 open residuals and 6 research relay directions. These counts describe the research catalog, not completed experiments.
 
 See the [Figure Index](FIGURE-INDEX.md), [Glossary](GLOSSARY.md), [Abstract](ABSTRACT.md) and [Changelog](CHANGELOG.md) for navigation and terminology.
 

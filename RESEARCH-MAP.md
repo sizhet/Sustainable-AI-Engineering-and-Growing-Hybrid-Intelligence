@@ -155,6 +155,6 @@ A new contribution should identify its inherited anchor, localized residual, pro
 
 Record changes through [CHANGELOG](CHANGELOG.md), update the affected research assets, and preserve prior qualified versions. See [Relay Invitation](RELAY-INVITATION.md) for participation and [Glossary](GLOSSARY.md) for terminology.
 
-The v0.1.0 map is a proposed research organization. No experiments are reported as completed by this map. Relative links follow the planned repository structure and require final repository-level verification.
+The v0.1.0 map is a proposed research organization. No experiments are reported as completed by this map. 
 
 > A research map should not merely tell readers where intelligence has arrived. It should help them discover where their own comparative advantage can contribute to its next qualified growth.

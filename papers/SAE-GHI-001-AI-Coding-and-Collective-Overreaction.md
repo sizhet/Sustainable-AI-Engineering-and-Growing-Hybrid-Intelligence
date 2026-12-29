@@ -193,4 +193,4 @@ The 5X Rational Reference provides a revisable action anchor. High-speed AI expl
 -   [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md)
 -   [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*SAE-GHI v0.1.0 --- Research Relay Piece. Internal references follow the canonical repository structure; planned assets require release-time link validation.*
+*SAE-GHI v0.1.0 --- Research Relay Piece. Internal references follow the canonical repository structure.*

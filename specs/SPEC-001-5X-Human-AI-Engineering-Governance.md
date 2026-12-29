@@ -226,6 +226,6 @@ Open residuals include calibrated understanding-demand units, mastery assessment
 - [High Water Marks](../research/HIGH-WATER-MARKS.md)
 - [Baselines and MVP Validation](../research/BASELINES-AND-MVP-VALIDATION.md)
 
-Preserves HWM-01 through HWM-06 and connects HWM-10, HWM-11 and HWM-19. Relative links refer to the planned v0.1.0 repository and require release-time verification.
+Preserves HWM-01 through HWM-06 and connects HWM-10, HWM-11 and HWM-19. Relative links refer to the v0.1.0 repository and require release-time verification.
 
 > Let high-speed intelligence expand the space of possibilities, and let qualified human–AI engineering determine what the system can responsibly inherit.

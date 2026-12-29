@@ -204,4 +204,4 @@ The objective is not to constrain the speed of artificial intelligence, but to c
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 - [Research Map](../RESEARCH-MAP.md)
 
-All internal links refer to the planned v0.1.0 repository structure. Planned assets require existence and link verification before release.
+All internal links refer to the v0.1.0 repository structure. 

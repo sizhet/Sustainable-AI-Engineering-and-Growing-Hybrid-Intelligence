@@ -175,7 +175,7 @@ The proposed ISM–Hybrid Intelligence Growth relationship is a research directi
 
 ## 12. High Water Marks and Conclusion
 
-This paper primarily preserves HWM-18 (Capability Residual versus Structural Residual) and HWM-19 (Method-Level Addressability, native computing, and persistent qualification), while connecting HWM-13 through HWM-17 and HWM-20. These identifiers refer to the planned repository research register; they do not indicate empirical certification.
+This paper primarily preserves HWM-18 (Capability Residual versus Structural Residual) and HWM-19 (Method-Level Addressability, native computing, and persistent qualification), while connecting HWM-13 through HWM-17 and HWM-20. These identifiers refer to the repository research register; they do not indicate empirical certification.
 
 The central distinction is between possessing useful intelligence and organizing that intelligence so that it can reliably assume, learn, and inherit a professional responsibility. Hybrid SI offers a candidate path to study that distinction through concrete engineering, controlled comparison, and reversible growth.
 
@@ -192,4 +192,4 @@ The central distinction is between possessing useful intelligence and organizing
 - [High Water Marks](../research/HIGH-WATER-MARKS.md)
 - [Baselines and MVP Validation](../research/BASELINES-AND-MVP-VALIDATION.md)
 
-Navigation targets follow the planned v0.1.0 repository structure and require release-time link verification.
+Navigation targets follow the v0.1.0 repository structure and require release-time link verification.

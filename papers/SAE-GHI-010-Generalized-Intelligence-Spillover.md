@@ -221,4 +221,3 @@ The research objective is to discover which intelligence can be transferred, why
 - [Baselines and MVP Validation](../research/BASELINES-AND-MVP-VALIDATION.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Internal links follow the planned repository structure and require release-time verification.*
